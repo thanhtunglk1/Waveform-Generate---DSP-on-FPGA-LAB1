@@ -1,0 +1,17 @@
+Analysis & Synthesis Status : Successful - Wed Dec 10 10:21:53 2025
+Quartus Prime Version : 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+Revision Name : top_module
+Top-level Entity Name : top_module
+Family : Cyclone V
+Logic utilization (in ALMs) : N/A
+Total registers : 285
+Total pins : 75
+Total virtual pins : 0
+Total block memory bits : 0
+Total DSP Blocks : 2
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 1
+Total DLLs : 0

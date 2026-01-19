@@ -1,0 +1,2 @@
+Info (10281): Verilog HDL Declaration information at config_codec.sv(46): object "DONE" differs only in case from object "done" in the same scope File: E:/virtual_machine/Mount/DSP_on_FPGA_Copy/top_module/00_src_codec/config_codec.sv Line: 46
+Info (10281): Verilog HDL Declaration information at config_codec.sv(43): object "START" differs only in case from object "start" in the same scope File: E:/virtual_machine/Mount/DSP_on_FPGA_Copy/top_module/00_src_codec/config_codec.sv Line: 43
